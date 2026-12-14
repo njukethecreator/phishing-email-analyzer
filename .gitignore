@@ -1,0 +1,5 @@
+# Keep real emails private, only the fake samples get uploaded
+*.eml
+!samples/*.eml
+windows_logins.csv
+__pycache__/
